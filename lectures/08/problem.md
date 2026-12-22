@@ -138,7 +138,9 @@ uv run --with mlflow==3.18.0 mlflow server --backend-store-uri sqlite:///.cache/
 | 種類 | 名前 | 中身 |
 |---|---|---|
 | 条件 | `model`、`model_version` | 指定したモデル名と、API が返した版付きのモデル名 |
-| 条件 | `instructions_sha`、`tools_sha` | 指示文と、モデルに渡したツールの指紋 |
+指定したモデル名：gemini-3.5-flash-lite　APIが返した版付きのモデル名：
+gemini-3.5-flash-lite
+| 条件 | `instructions_sha`、`tools_sha` | 指示文と、モデルに渡したツールの指紋 |d61fcdc2569d
 | 条件 | `index_sha`、`embedding_model`、`rag_top_k` | 検索に使う索引の指紋と、作ったときの設定 |
 | 条件 | `eval_set`、`eval_set_sha`、`judge` | 評価セットの版と指紋、判定の方法 |
 | 結果 | `pass_rate`、`citation_rate` | 退行ケースの合格率と、出典付与率 |
